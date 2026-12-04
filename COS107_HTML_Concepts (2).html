@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COS 107 Assignment - HTML Concepts Explained</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px 50px;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+        header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+        header h2 {
+            color: #3498db;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        header p {
+            color: #555;
+            font-size: 1.05rem;
+        }
+        .group-members {
+            background: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 20px 25px;
+            margin-bottom: 35px;
+        }
+        .group-members h3 {
+            color: #2c3e50;
+            margin-bottom: 12px;
+            font-size: 1.15rem;
+        }
+        .group-members ol {
+            columns: 2;
+            column-gap: 30px;
+            padding-left: 20px;
+        }
+        .group-members li {
+            margin-bottom: 6px;
+            break-inside: avoid;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        section h2 {
+            color: #2c3e50;
+            font-size: 1.35rem;
+            border-left: 5px solid #3498db;
+            padding-left: 12px;
+            margin-bottom: 15px;
+        }
+        section h3 {
+            color: #2980b9;
+            font-size: 1.1rem;
+            margin: 18px 0 10px;
+        }
+        p {
+            margin-bottom: 12px;
+        }
+        ul, ol {
+            margin: 10px 0 15px 25px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 16px 20px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 0.92rem;
+            line-height: 1.5;
+            margin: 12px 0 18px;
+        }
+        code {
+            font-family: 'Consolas', 'Courier New', monospace;
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        pre code {
+            background: none;
+            padding: 0;
+            color: inherit;
+        }
+        .note {
+            background: #e8f4fd;
+            border-left: 4px solid #3498db;
+            padding: 12px 16px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background: #2c3e50;
+            color: #fff;
+        }
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 20px;
+            }
+            .group-members ol {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>COS 107 ASSIGNMENT</h1>
+            <h2>TOPIC: HTML CONCEPTS EXPLAINED</h2>
+            <p>COURSE: COS 107</p>
+        </header>
+
+        <div class="group-members">
+            <h3>GROUP MEMBERS</h3>
+            <ol>
+                <li>Eze Uchechukwu Daniel — 26/0387</li>
+                <li>Eyinade Daniel — 26/2111</li>
+                <li>Eze Chinedum Samuel — 26/0742</li>
+                <li>Eronini Clinton Kamsiyochukwu — 26/1612</li>
+                <li>Ezeah Kamsiyochukwu Finnian — 26/0760</li>
+                <li>Eze-Alozie Chibuikem Emmanuel — 26/2304</li>
+                <li>Enyeribe Onyedika Emmanuel — 26/1059</li>
+                <li>Enitan Genesis Olorunwapelumi — 26/0819</li>
+                <li>Eriobu David Tochukwu — 26/1090</li>
+                <li>Ezeibekwe Melvin — 26/1087</li>
+            </ol>
+        </div>
+
+        <!-- 1. Ordered and Unordered Lists -->
+        <section id="lists">
+            <h2>1. Ordered and Unordered Lists in HTML</h2>
+            <p>Lists are used in HTML to arrange items in an organized way instead of writing them as ordinary paragraphs.</p>
+
+            <h3>A.) Ordered List <code>&lt;ol&gt;</code></h3>
+            <p>An ordered list is used when the order of items matters. The browser automatically numbers the items as 1, 2, 3…</p>
+            <pre><code>&lt;ol&gt;
+  &lt;li&gt;Wake up&lt;/li&gt;
+  &lt;li&gt;Brush teeth&lt;/li&gt;
+  &lt;li&gt;Go to school&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+
+            <h3>B.) Unordered List <code>&lt;ul&gt;</code></h3>
+            <p>An unordered list is used when the order doesn’t matter. The items are shown with bullets.</p>
+            <pre><code>&lt;ul&gt;
+  &lt;li&gt;Rice&lt;/li&gt;
+  &lt;li&gt;Beans&lt;/li&gt;
+  &lt;li&gt;Meat&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+        </section>
+
+        <!-- 2. Internal Linking -->
+        <section id="internal-linking">
+            <h2>2. Internal Linking Using ID Attributes</h2>
+            <p>Internal linking is when you link to a specific part of the same page by giving that part a unique <code>id</code>, then linking to it with <code>#id-name</code>.</p>
+
+            <h3>Basic Example</h3>
+            <pre><code>&lt;a href="#about"&gt;Go to About&lt;/a&gt;
+
+&lt;h2 id="about"&gt;About Us&lt;/h2&gt;
+&lt;p&gt;This is the about section.&lt;/p&gt;</code></pre>
+            <p class="note">Clicking "Go to About" will scroll the page down to the <code>&lt;h2&gt;</code> with <code>id="about"</code>.</p>
+
+            <h3>Full Page Example</h3>
+            <pre><code>&lt;!-- Menu --&gt;
+&lt;a href="#home"&gt;Home&lt;/a&gt;
+&lt;a href="#services"&gt;Services&lt;/a&gt;
+&lt;a href="#contact"&gt;Contact&lt;/a&gt;
+
+&lt;!-- Sections --&gt;
+&lt;section id="home"&gt;
+  &lt;h2&gt;Home&lt;/h2&gt;
+  &lt;p&gt;Welcome to our site.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id="services"&gt;
+  &lt;h2&gt;Services&lt;/h2&gt;
+  &lt;p&gt;Here are our services.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id="contact"&gt;
+  &lt;h2&gt;Contact&lt;/h2&gt;
+  &lt;p&gt;Contact us here.&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+
+            <h3>Back to Top Example</h3>
+            <pre><code>&lt;body id="top"&gt;
+  &lt;!-- lots of content --&gt;
+  &lt;a href="#top"&gt;Back to Top ↑&lt;/a&gt;
+&lt;/body&gt;</code></pre>
+        </section>
+
+        <!-- 3. HTML Forms -->
+        <section id="forms">
+            <h2>3. HTML Forms and the Different Types of Inputs</h2>
+            <p>A form is used to collect information from users, like when you sign up, log in, or fill a survey.</p>
+            <p>A form is created with the <code>&lt;form&gt;</code> tag. Inside it, we use <code>&lt;input&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;textarea&gt;</code>, <code>&lt;select&gt;</code> and <code>&lt;button&gt;</code>.</p>
+
+            <pre><code>&lt;form&gt;
+  &lt;label&gt;Name:&lt;/label&gt;
+  &lt;input type="text" placeholder="Enter your name"&gt;
+  &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+            <h3>Different Types of Input in Forms</h3>
+            <ol>
+                <li><strong>Text:</strong> <code>&lt;input type="text"&gt;</code> — for short text like a name.</li>
+                <li><strong>Password:</strong> <code>&lt;input type="password"&gt;</code> — hides the characters typed.</li>
+                <li><strong>Email:</strong> <code>&lt;input type="email"&gt;</code> — for email address; it checks for the @ symbol.</li>
+                <li><strong>Number:</strong> <code>&lt;input type="number"&gt;</code> — only allows numbers.</li>
+            </ol>
+        </section>
+
+        <!-- 4. HTML Tables -->
+        <section id="tables">
+            <h2>4. HTML Tables</h2>
+            <p>Tables are used to arrange data in rows and columns, like a timetable, result sheet, or price list.</p>
+            <p>A table is created with the <code>&lt;table&gt;</code> tag. Inside it:</p>
+            <ul>
+                <li><code>&lt;tr&gt;</code> means Table Row</li>
+                <li><code>&lt;th&gt;</code> means Table Header (bold heading)</li>
+                <li><code>&lt;td&gt;</code> means Table Data (normal cell)</li>
+                <li><code>&lt;caption&gt;</code> is used for the title of the table</li>
+            </ul>
+
+            <pre><code>&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Daniel&lt;/td&gt;
+    &lt;td&gt;18&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+            <p>You can also merge cells using <code>colspan</code> (to merge columns) and <code>rowspan</code> (to merge rows) to make the table look more organized.</p>
+
+            <h3>Rendered Example</h3>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                </tr>
+                <tr>
+                    <td>Daniel</td>
+                    <td>18</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- 5. Semantic Tags -->
+        <section id="semantic">
+            <h2>5. Semantic Tags</h2>
+            <p>Semantic tags are tags that clearly describe their meaning to both the browser and the developer.</p>
+            <p>Before semantic tags, developers used <code>&lt;div&gt;</code> for everything, so it was hard to know what each part was for. Semantic tags solve that problem.</p>
+
+            <h3>Common Semantic Tags</h3>
+            <ul>
+                <li><code>&lt;header&gt;</code> — For the top part of a page</li>
+                <li><code>&lt;nav&gt;</code> — For navigation links</li>
+                <li><code>&lt;main&gt;</code> — For the main content of the page</li>
+                <li><code>&lt;section&gt;</code> — For a section or group of related content</li>
+                <li><code>&lt;article&gt;</code> — For independent content like a blog post or news article</li>
+            </ul>
+
+            <p><strong>Benefits:</strong> Semantic tags make the code easier to read, help search engines (Google) understand the page, and help screen readers for visually impaired users.</p>
+        </section>
+
+        <!-- 6. HTML Characters / Entities -->
+        <section id="entities">
+            <h2>6. HTML Characters (Entities)</h2>
+            <p>Some characters have special meaning in HTML, so you can’t type them directly. For example, <code>&lt;</code> is used to start a tag, so if you want to show &lt; on a webpage, you must use a special code.</p>
+            <p>These special codes are called <strong>HTML Entities</strong> or <strong>Character References</strong>. They start with <code>&amp;</code> and end with <code>;</code>.</p>
+
+            <h3>Common Entities</h3>
+            <ul>
+                <li><code>&amp;lt;</code> — shows &lt; (less than)</li>
+                <li><code>&amp;gt;</code> — shows &gt; (greater than)</li>
+                <li><code>&amp;amp;</code> — shows &amp; (ampersand)</li>
+                <li><code>&amp;quot;</code> — shows " (double quote)</li>
+                <li><code>&amp;copy;</code> — shows © (copyright)</li>
+            </ul>
+
+            <pre><code>&lt;p&gt;5 &amp;lt; 10 and 10 &amp;gt; 5&lt;/p&gt;
+&lt;p&gt;&amp;copy; 2026&lt;/p&gt;</code></pre>
+
+            <p class="note">Result: 5 &lt; 10 and 10 &gt; 5<br>© 2026</p>
+        </section>
+
+        <footer>
+            <p>COS 107 — HTML Concepts Explained | Group Assignment</p>
+        </footer>
+    </div>
+</body>
+</html>
